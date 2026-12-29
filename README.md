@@ -8,7 +8,7 @@ Converts the units found on tools and in manuals: torque, pressure, air flow, po
 ?- convert(100, nm, lbf_ft, X).
 X = 73.75621492772655.
 ?- inch_fraction(10, 16, F, Error).
-F = 3 rdiv 8 (printed as 3r8), Error = -0.475.
+F = 3 rdiv 8 (printed as 3r8), Error = -0.4750000000000014.
 ```
 
 Every exported predicate is documented in the source with PlDoc. Run the
